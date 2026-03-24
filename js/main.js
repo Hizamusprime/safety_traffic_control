@@ -7,7 +7,7 @@
 //   - Your n8n webhook endpoint
 //   - A Supabase Edge Function URL
 //   - A Render backend route  e.g. https://your-app.onrender.com/api/quote
-const QUOTE_ENDPOINT = 'https://YOUR_N8N_OR_SUPABASE_WEBHOOK_URL/quote';
+const QUOTE_ENDPOINT = 'https://safetytrafficcontrol.app.n8n.cloud/webhook-test/49504760-5a52-4edf-a82e-8c4c028ef6e3';
 // ─────────────────────────────────────────────────────────────
 
 document.addEventListener('DOMContentLoaded', () => {
